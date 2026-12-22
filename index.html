@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0d131f">
+<title>Baby Monitor</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+  :root { --night: #0d131f; --card: #1d2435; --text: #f4f1e8; --soft: #b4bacd; --calm: #8fd3b6; --warn: #ffc46b; }
+  * { box-sizing: border-box; }
+  html { background: var(--night); }
+  body { margin: 0 auto; max-width: 34rem; padding: 1.5rem 1.25rem 4rem; color: var(--text); font: 1.0625rem/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { display: flex; align-items: center; gap: .9rem; margin-bottom: 1.5rem; }
+  header img { width: 3.25rem; height: 3.25rem; border-radius: 1rem; }
+  h1 { font-size: 1.6rem; line-height: 1.2; margin: 0; }
+  h2 { font-size: 1.2rem; margin: 2.4rem 0 .5rem; }
+  p { margin: .5rem 0; }
+  .soft { color: var(--soft); }
+  .button { display: block; padding: 1.05rem 1rem; border-radius: 1.1rem; background: var(--calm); color: #0d131f; font-weight: 700; font-size: 1.15rem; text-align: center; text-decoration: none; }
+  .button:focus-visible, summary:focus-visible { outline: 3px solid var(--warn); outline-offset: 3px; }
+  .under { text-align: center; color: var(--soft); font-size: .95rem; }
+  .warn { margin: 1.75rem 0; padding: .9rem 1.1rem; border-left: 4px solid var(--warn); border-radius: .6rem; background: var(--card); }
+  .warn strong { color: var(--warn); }
+  ol, ul { padding-left: 1.35rem; margin: .5rem 0; }
+  li { margin: .45rem 0; }
+  details { margin: .7rem 0; padding: .8rem 1.1rem; border-radius: .9rem; background: var(--card); }
+  summary { cursor: pointer; font-weight: 600; }
+  .square { display: block; width: min(14rem, 70%); margin: 1rem auto; border-radius: .6rem; }
+</style>
+</head>
+<body>
+<header>
+  <img src="icon.svg" alt="">
+  <h1>Baby Monitor</h1>
+</header>
+
+<p class="button" style="background:var(--card);color:var(--warn)">The app will be here this evening</p>
+<p class="under">Version 1.1. For Android 8 and newer, not for iPhone.</p>
+
+<div class="warn">
+  <p><strong>Before you update the baby phone</strong></p>
+  <p>Updating it stops the monitor until you open Baby Monitor on it again. Don’t do it while the child sleeps. Update the parents’ phones first and the baby phone last.</p>
+</div>
+
+<h2>Install or update</h2>
+<ol>
+  <li>Tap <b>Download for Android</b> and open the file.</li>
+  <li>Tap <b>Install</b>. If an older version is there, it says <b>Update</b>: your links and settings stay.</li>
+  <li>If the phone doesn’t allow apps from the browser, tap <b>Settings</b> and allow it, then go back.</li>
+</ol>
+<details>
+  <summary>The phone refuses to install it</summary>
+  <p>Android warns about every app that doesn’t come from the Play Store.</p>
+  <ul>
+    <li><b>Samsung:</b> Settings, Security and privacy, <b>Auto Blocker</b>, off. Install the app, then switch Auto Blocker on again.</li>
+    <li><b>Google Play Protect:</b> tap <b>More details</b>, then <b>Install anyway</b>.</li>
+  </ul>
+</details>
+
+<h2>Set it up the first time</h2>
+<p class="soft">All phones have to be on the same Wi-Fi.</p>
+<ol>
+  <li><b>On the phone that stays with the child:</b> open Baby Monitor and tap <b>It stays with the baby</b>. Allow the microphone, the camera and notifications. It shows a square.</li>
+  <li><b>On each parent’s phone:</b> open Baby Monitor, tap <b>It is for a parent</b>, and point it at the square. You hear the room after a few seconds.</li>
+  <li>Allow notifications, and allow the app to run in the background. Without these the alarm can fail.</li>
+  <li>Keep the baby phone on its charger, at least a metre from the bed and never in it. Turn its screen towards the bed.</li>
+</ol>
+<p><b>Then try the alarm.</b> The baby phone goes dark by itself: hold one finger on it for 3 seconds. Tap <b>Stop</b>, then the four numbers it asks a grown-up for. The parents’ phones have to ring after about 15 seconds, also when they are locked. Tap <b>Start</b> on the baby phone afterwards.</p>
+<details>
+  <summary>So that the phone doesn’t put the app to sleep</summary>
+  <ul>
+    <li><b>Samsung:</b> Settings, Battery, Background usage limits, <b>Never sleeping apps</b>: add Baby Monitor.</li>
+    <li><b>Honor and Huawei:</b> Settings, Apps, App launch, Baby Monitor: <b>Manage manually</b>, and leave all three switches on.</li>
+  </ul>
+</details>
+
+<h2>On the road</h2>
+<p>Switch on the hotspot on a parent’s phone and connect the baby phone to it. Everything works as at home. Try it once before you leave.</p>
+
+<h2>Good to know</h2>
+<ul>
+  <li>It works over your own Wi-Fi or hotspot only. Nothing goes to the internet, and there is no account.</li>
+  <li><b>Look</b>, the second icon, shows only the camera: no sound and no alarm. To hear the child, open Baby Monitor.</li>
+  <li>After the baby phone was restarted or updated, open Baby Monitor on it. It can’t start by itself, and the parents’ phones ring until you do.</li>
+  <li>During a phone call a parent’s phone may not play the sound. It buzzes at loud sounds.</li>
+  <li>It helps you listen. It doesn’t replace checking on your child.</li>
+</ul>
+
+<h2>Put it on another phone</h2>
+<p>Scan this square with that phone’s camera to open this page there.</p>
+<img class="square" src="square.svg" alt="Square with the address of this page">
+<p class="under">gdubzmachine.github.io/baby-monitor</p>
+
+<h2>New in 1.1</h2>
+<ul>
+  <li><b>Look:</b> see the child for a moment without starting to listen.</li>
+  <li><b>Light:</b> make the baby phone’s screen glow faintly from your own phone, and turn it up slowly until you can see the child.</li>
+  <li><b>Dark stays dark:</b> a touch on the baby phone at night shows a few dim words and nothing else. A grown-up holds one finger on it for 3 seconds. Stop, linking and removing a phone ask for four numbers.</li>
+  <li>Your phone tells you when the baby phone was unplugged, is nearly empty or gets too hot.</li>
+</ul>
+</body>
+</html>
